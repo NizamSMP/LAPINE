@@ -22,8 +22,8 @@ Route::middleware('auth')->group(function (): void {
 });
 
 // Endpoint API untuk praktikum deployment
-Route::get('/api/bunnies', function () {
-    return \App\Models\Bunny::all();
+Route::get('/api/products', function () {
+    return \App\Models\Product::all();
 });
 
 // Panduan asprak (tersembunyi, dikunci PIN dari ASPRAK_PIN di .env)
